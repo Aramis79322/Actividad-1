@@ -1,8 +1,8 @@
 # Calculadora de Edad — Actividad 1 (Revisión Integral Python & C++)
 
-**Materia:** Laboratorio de Programación (LPR) — 5° Año 3° División A-B  
+**Materia:** Laboratorio de Programación (LPR) — 5° Año 3° División A
 **Institución:** E.E.S.T. N° 1 'Eduardo Ader' - Vicente López  
-**Profesor:** Prof. Mansilla Muñoz York Elías  
+**Profesor:** Yamil Ganduglia
 **Estudiante:** Aramis Demaria  
 **Año:** 2026
 
