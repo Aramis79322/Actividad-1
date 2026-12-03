@@ -1,9 +1,9 @@
 /*
  ====================================================================
  Materia: Laboratorio de Programacion (LPR)
- E.E.S.T. N 1 "Eduardo Ader" — Vicente Lopez
- Curso: 5 Ano 3 Division
- Profesor: Prof. Mansilla Muñoz York Elías
+ E.E.S.T. N° 1
+ Grupo: A
+ Profesor: Yamil Ganduglia
  Estudiante: Aramis Demaria
  Archivo: calculadoraEdad.cpp
  Objetivo: Calcular edad exacta validando calendario real (bisiestos).
@@ -41,7 +41,11 @@ int main() {
     int diaA = 8, mesA = 7, anioA = 2026; // Fecha actual para el ejercicio
 
     cout << "=====================================================" << endl;
-    cout << " CALCULADORA DE EDAD DE: Aramis Demaria " << endl;
+    cout << " CALCULADORA DE EDAD" << endl;
+    cout << " Estudiante: Aramis Demaria" << endl;
+    cout << " Escuela: E.E.S.T N° 1" << endl;
+    cout << " Profesor: Yamil Ganduglia" << endl;
+    cout << " Grupo: A" << endl;
     cout << "=====================================================" << endl;
     cout << "Ingrese Dia, Mes y Anio de nacimiento (separados por espacios): ";
     cin >> diaN >> mesN >> anioN;
